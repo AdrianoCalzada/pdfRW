@@ -1,0 +1,6 @@
+# Virtual environment
+venv_pdf_project/
+__pycache__/
+
+# Output files
+output.pdf
